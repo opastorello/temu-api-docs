@@ -2,7 +2,7 @@
 
 > Documentação da [Temu Partner API](https://partner.temu.com/documentation) em markdown — atualizada automaticamente todo dia via GitHub Actions.
 
-[![CI](https://github.com/opastorello/temu-api-docs/actions/workflows/update-docs.yml/badge.svg)](https://github.com/opastorello/temu-api-docs/actions/workflows/update-docs.yml) <!-- badge:files -->![294 arquivos](https://img.shields.io/badge/arquivos-294-blue)<!-- /badge --> <!-- badge:date -->![2026-12-03](https://img.shields.io/badge/atualizado-2026--12--03-green)<!-- /badge -->
+[![CI](https://github.com/opastorello/temu-api-docs/actions/workflows/update-docs.yml/badge.svg)](https://github.com/opastorello/temu-api-docs/actions/workflows/update-docs.yml) <!-- badge:files -->![295 arquivos](https://img.shields.io/badge/arquivos-295-blue)<!-- /badge --> <!-- badge:date -->![2026-12-04](https://img.shields.io/badge/atualizado-2026--12--04-green)<!-- /badge -->
 
 **Base URL:** `https://openapi-b-global.temu.com/openapi/router` · **Método:** `POST` · **Auth:** `app_key` + `access_token` + `timestamp` + `sign` (MD5)
 
@@ -16,7 +16,7 @@
 | `api-integration-guide/` | <!-- count:api-integration-guide -->132<!-- /count --> | Guias de integração por domínio |
 | `api-reference/authorization/` | <!-- count:authorization -->7<!-- /count --> | OAuth e tokens de acesso |
 | `api-reference/product/` | <!-- count:product -->59<!-- /count --> | Catálogo de produtos |
-| `api-reference/order/` | <!-- count:order -->13<!-- /count --> | Pedidos |
+| `api-reference/order/` | <!-- count:order -->14<!-- /count --> | Pedidos |
 | `api-reference/shipping/` | <!-- count:shipping -->19<!-- /count --> | Logística e envio |
 | `api-reference/returns/` | <!-- count:returns -->12<!-- /count --> | Devoluções e pós-venda |
 | `api-reference/promotions/` | <!-- count:promotions -->6<!-- /count --> | Promoções |
@@ -179,7 +179,7 @@
 | `bg.local.compliance.goods.list.query` | Listar produtos compliance |
 | `bg.local.goods.videocoverimage.get` | Capa de vídeo |
 
-### Order (<!-- count:order -->13<!-- /count --> endpoints)
+### Order (<!-- count:order -->14<!-- /count --> endpoints)
 
 | Endpoint | Descrição |
 |---|---|

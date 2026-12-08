@@ -311,6 +311,8 @@ Add New Items On Temu
 | 150011000 | Attribute or Specification Error: {*} |
 | 150010217 | The shipping fee calculated by the shipping template bound to the item exceeds the upper limit. Please reduce the additional shipping fee amount of the shipping template |
 | 150011023 | New version processing. |
+| 150010260 | No categories are recommended. Please complete product name and try again. |
+| 150010261 | The recommended categories cannot be sold. Category: {*} |
 
 ## Request Example
 

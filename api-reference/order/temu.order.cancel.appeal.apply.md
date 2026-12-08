@@ -42,6 +42,7 @@ Support merchants to initiate cancellation requests through the interface
 
 | Error Code | Message |
 |---|---|
+| 120050005 | Invalid proofUrlList. Please upload your proof materials via Partner Platform → Documentation → Developer Guide → Product API Overview → Product Materials Upload, and use the generated links in proofUrlList before retrying. |
 | 120050003 | Cancel appeal failed |
 | 120050002 | Invalid parent order sn |
 | 120050001 | Invalid cancel type |

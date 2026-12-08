@@ -332,6 +332,8 @@ Add New Items On Temu
 | 150011001 | We have limited the number of products that can be listed per day to {*} to optimize product listing  efficiency. |
 | 150011000 | Attribute or Specification Error: {*} |
 | 150010217 | The shipping fee calculated by the shipping template bound to the item exceeds the upper limit. Please reduce the additional shipping fee amount of the shipping template |
+| 150010260 | No categories are recommended. Please complete product name and try again. |
+| 150010261 | The recommended categories cannot be sold. Category: {*} |
 
 ## Request Example
 

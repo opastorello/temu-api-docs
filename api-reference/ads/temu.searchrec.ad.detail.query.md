@@ -2,7 +2,7 @@
 
 **Advertising campaign details query interface**
 
-Advertising campaign details query
+Advertising campaign details query, only for semi-managed store and local seller store
 
 **Method:** POST  
 **URL:** https://openapi-b-global.temu.com/openapi/router

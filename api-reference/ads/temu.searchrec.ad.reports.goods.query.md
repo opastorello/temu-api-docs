@@ -2,7 +2,7 @@
 
 **Advertisement goods data report (goods dimension) interface**
 
-Advertisement goods data report (goods dimension)
+Advertisement goods data report (goods dimension), only for semi-managed store and local seller store
 
 **Method:** POST  
 **URL:** https://openapi-b-global.temu.com/openapi/router

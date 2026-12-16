@@ -2,7 +2,7 @@
 
 **Advertisement overall data report (mall dimension) interface**
 
-Advertisement overall data report (mall dimension)
+Advertisement overall data report (mall dimension), only for semi-managed store and local seller store
 
 **Method:** POST  
 **URL:** https://openapi-b-global.temu.com/openapi/router

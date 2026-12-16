@@ -2,7 +2,7 @@
 
 **Advertisement creation interface**
 
-Advertisement creation
+Advertisement creation, only for semi-managed store and local seller store
 
 **Method:** POST  
 **URL:** https://openapi-b-global.temu.com/openapi/router

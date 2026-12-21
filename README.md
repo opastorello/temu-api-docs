@@ -2,7 +2,7 @@
 
 > Documentação da [Temu Partner API](https://partner.temu.com/documentation) em markdown — atualizada automaticamente todo dia via GitHub Actions.
 
-[![CI](https://github.com/opastorello/temu-api-docs/actions/workflows/update-docs.yml/badge.svg)](https://github.com/opastorello/temu-api-docs/actions/workflows/update-docs.yml) <!-- badge:files -->![296 arquivos](https://img.shields.io/badge/arquivos-296-blue)<!-- /badge --> <!-- badge:date -->![2026-12-20](https://img.shields.io/badge/atualizado-2026--12--20-green)<!-- /badge -->
+[![CI](https://github.com/opastorello/temu-api-docs/actions/workflows/update-docs.yml/badge.svg)](https://github.com/opastorello/temu-api-docs/actions/workflows/update-docs.yml) <!-- badge:files -->![297 arquivos](https://img.shields.io/badge/arquivos-297-blue)<!-- /badge --> <!-- badge:date -->![2026-12-21](https://img.shields.io/badge/atualizado-2026--12--21-green)<!-- /badge -->
 
 **Base URL:** `https://openapi-b-global.temu.com/openapi/router` · **Método:** `POST` · **Auth:** `app_key` + `access_token` + `timestamp` + `sign` (MD5)
 
@@ -13,7 +13,7 @@
 | Diretório | Arquivos | Descrição |
 |---|---|---|
 | `developer-guide/` | <!-- count:developer-guide -->22<!-- /count --> | Setup, autenticação, exemplos |
-| `api-integration-guide/` | <!-- count:api-integration-guide -->132<!-- /count --> | Guias de integração por domínio |
+| `api-integration-guide/` | <!-- count:api-integration-guide -->133<!-- /count --> | Guias de integração por domínio |
 | `api-reference/authorization/` | <!-- count:authorization -->7<!-- /count --> | OAuth e tokens de acesso |
 | `api-reference/product/` | <!-- count:product -->59<!-- /count --> | Catálogo de produtos |
 | `api-reference/order/` | <!-- count:order -->15<!-- /count --> | Pedidos |

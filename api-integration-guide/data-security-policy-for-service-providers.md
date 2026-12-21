@@ -4,238 +4,232 @@
 
 Data Security Policy for Service Providers
 
-This policy provides guidelines to help service providers enhance compliance and security in data processing, while preventing data breaches caused by both internal and external security threats. It is also aimed at strengthening system security and standardizing practices among service providers.
+The Data Security Policy for Service Providers (this "**Policy**") establishes guidelines to help Service Providers strengthen data processing compliance and security practice, and ensure that appropriate technical and organizational security measures are implemented throughout the data processing lifecycle. 
 
-This policy applies to service providers receiving data shared by Temu. In the event of a violation, Temu may require corrective action and may suspend or terminate data access if necessary.
+This Policy also aims to protect the confidentiality, integrity and availability of data provided or made available by Temu to Service Provider and related information systems, mitigate security risks arising from both internal and external threats, and prevent unauthorized access, use, disclosure, alteration, loss or destruction of such data. 
 
-### 
+This policy applies to all Service Providers that access, receive or otherwise process data provided or made available by Temu. 
 
-**1.Definitions**
+**1. Definitions**
 
-**Service Provider**: Refers to any external service provider receiving data from Temu, including logistics providers, ERP service providers, merchandise partners with self-developed applications, and others.
+Capitalized terms used throughout this Policy shall have the meanings assigned to them below:
 
-**Data subject**: Refers to any individual who can be identified, directly or indirectly.
+**1.1 Service Provider**: Any external service provider that access, receive or otherwise process data provided **or** made available by Temu, including but not limited to logistics providers, ERP service providers, merchandise partners with self-developed applications.
 
-**Personal Data**: Refers to any information relating to an identified or identifiable individual or household.
+**1.2 Data Subject**: Any individual to whom Personal Data relates, whether directly or indirectly.
 
-**Security Incident**: Refers to a security breach that results in the accidental or unlawful destruction, loss, alteration, unauthorized disclosure of, or access to personal data that is transmitted, stored or otherwise processed.
+**1.3 Personal Data**: Any information that identifies, relates to, describes, is reasonably capable of being associated with, or is linked or reasonably linkable, directly or indirectly, to an identified or identifiable natural person or household. “Personal Data” shall include analogous terms under applicable data protection laws.
 
-### 
+**1.4 Security Incident**: Any actual or suspended security breach, incident or security vulnerability that results in, or is reasonably likely to result in, the accidental or unlawful **destruction**, loss, alteration, unauthorized disclosure of, or access to Personal Data that is transmitted, stored or otherwise processed by, or is in the possession or control of, the Service Provider.
 
-**2.General Security Measures**
+**2. General Security Measures**
 
-Service Providers shall implement the following security measures to protect the confidentiality, integrity, and availability of data and to ensure that the organization's operations comply with industry best practices and applicable regulatory requirements.
+Service Providers shall implement the following security measures to protect the confidentiality, integrity, and availability of data and to ensure that their operations comply with industry best practices and applicable regulatory requirements:
 
-#### 
+**2.1 Personnel Requirements**
 
-** 1）Personnel Requirements**
+a) Service Providers shall appoint dedicated personnel responsible for overseeing data security.
 
-Service Providers shall appoint dedicated personnel responsible for overseeing data security.
+b) Service Providers shall conduct audits and risk assessments to evaluate the likelihood and impact of data security risks. These activities shall help monitor and ensure compliance with established policies and procedures. In addition, senior management shall review the results of both audits and assessments.
 
-- 
+c) Service Providers shall provide their staff with data security and Personal Data protection training at least once every twelve (12) months to raise awareness and support ongoing compliance.
 
-Service Providers shall conduct audits and risk assessments to evaluate the likelihood and impact of data security risks. These assessments help monitor and ensure compliance with established policies and procedures. In addition, senior management shall to review the results of both audits and assessments.
+**2.2 Data Classification and Handling**
 
-- 
+Service Providers shall classify organizational data based on its confidentiality, availability, and integrity requirements, and define appropriate safeguards for each classification level. In particular, sensitive Personal Data shall be segregated to maintain its security.
 
-Service Providers shall provide annual data security and personal data protection training to their staff to raise awareness and ensure ongoing compliance.
+**2.3 Access Control**
 
-#### 
+a) Service Providers shall implement role-based access control (RBAC) and adhere to the principles of need-to-know and least privilege. Access to data and system functions shall be limited to what is necessary for users based on their specific roles and responsibilities.
 
-** 2）Data Classification and Handling**
+b) Service Providers shall regularly review and adjust access privileges to ensure that such privileges are revoked or modified within twenty-four (24) hours after an employee's termination or a significant change in the employee's job responsibilities.
 
-Service Providers shall classify organizational data based on its confidentiality, availability, and integrity requirements, defining appropriate safeguards for each classification level. In particular, sensitive data should be segregated to maintain its security.
+c) Service Providers shall monitor and document all unauthorized access attempts to ensure prompt responses and enhance security measures.
 
-#### 
+**2.4 Password and Key Management**
 
-** 3）Access Control**
+a) Service Providers shall use unique user IDs and passwords for all users.
 
-- 
+b) Service Providers shall adhere to industry standards for password complexity, including a minimum of eight (8) characters and the use of special characters, uppercase and lowercase letters.
 
-Service Providers shall implement role-based access control (RBAC) and adhere to the principles of need-to-know and least privilege. Access to data and system functions will be restricted to what is essential for users based on their specific roles and responsibilities.
+c) Service Providers shall ensure that all passwords and keys are stored in encrypted form. Plaintext passwords in code or databases are strictly prohibited.
 
-- 
+d) Service Providers shall update passwords regularly and implement a password history policy to prevent the reuse of recent passwords, thereby strengthening protection against potential breaches.
 
-Service Providers shall regularly review and adjust access privileges to ensure that access privileges are revoked or modified within 24 hours of employment termination or significant changes in job responsibilities.
+e) Service Providers shall require users to change password immediately after their initial use.
 
-- 
+f) Service Providers shall ensure that programmatic credentials (including API keys) are encrypted at rest, accessible only to authorized personnel, and rotated at least once every twelve (12) months or immediately upon suspected or confirmed compromise.
 
-Service Providers shall monitor and document all unauthorized access attempts to ensure a prompt response and enhance security measures.
+**2.5 Encryption in Transmission**
 
-#### 
+Service Providers shall encrypt all information in transit using secure protocols, such as TLS 1.2, TLS 1.2+, SFTP, or equivalent industry standards.
 
-** 4）Password and Key Management**
+**2.6 Deletion and Destruction**
 
-- 
+a) Service Providers shall delete, destroy, return or de-identify all data provided or made available by Temu, within thirty (30) days of receiving Temu's notice, unless otherwise required by applicable laws or regulations.
 
-Use of unique IDs and passwords for all users.
+b) Deletion shall follow industry best practices, including both logical and physical deletion methods, as applicable.
 
-- 
+c) Upon Temu's request, Service Providers shall provide written certification confirming that the relevant information has been securely deleted, destroyed, returned, de-identified, or otherwise processed in accordance with Temu's instructions.
 
-Adhere to industry standards for password complexity, including requiring a minimum of 8 characters, a mix of special characters, and both uppercase and lowercase letters.
+**2.7 Security Monitoring**
 
-- 
+a) Service Providers shall implement technical measures to monitor and record network operations and cybersecurity incidents, and shall retain the related logs in accordance with regulatory requirements.
 
-Ensure encrypted storage of all passwords and keys. Prohibit the use of plaintext passwords in code or databases to prevent unauthorized access.
+b) Service Providers shall establish change management procedures and tracking mechanisms to test, approve and monitor all material changes to their technology and information assets.
 
-- 
+c) Service Providers shall conduct thorough reviews and approvals, and shall continuously monitor technology and information assets to ensure security and compliance.
 
-Update passwords regularly and implement a password history policy to prevent the reuse of recent passwords, thereby strengthening security protection against potential breaches.
+**2.8 Cyber and Endpoint Security**
 
-- 
+a) Service Providers shall implement and maintain network security controls, providing enterprise firewalls, layered DMZ architectures, and intrusion detection systems and other traffic and event correlation procedures designed to protect systems against intrusion and limit the scope of any successful attack.
 
-Require immediate password changes after initial use to enhance security.
+b) Service Providers shall implement and maintain vulnerability assessment, patch management, threat protection technologies, and scheduled monitoring procedures designed to identify, assess, mitigate and protect against identified security threats, viruses, and other malicious code.
 
-#### 
+c) Service Providers shall implement controls to prevent employees from disabling, uninstalling, or modifying endpoint protection software (e.g., anti-virus, anti-malware, EDR, or equivalent). 
 
-** 5）Encryption in Transmission**
+d) Service Providers shall implement endpoint protection controls on all devices that access, process, or store information. Such control shall include storage encryption, removable media restrictions, controlled administrative access, and a screen lock with an automatic timeout after a maximum of fifteen (15) minutes of inactivity.
 
-Service Providers shall encrypt all Information in transmission with secure protocols such as TLS 1.2, TLS 1.2+, SFTP, etc.
+**2.9 Documentation Requirements**
 
-#### 
+Service Providers shall maintain documentation for network and endpoint protection controls, including network architecture diagrams and evidence of deployment and management of security controls (e.g., firewalls, WAF or equivalent solutions, IDS/IPS, and endpoint protection).
 
-** 6）Deletion and Destruction**
+**2.10  Physical and Environmental Security**
 
-- 
-
-Service Providers shall delete Temu's data within 30 days of receiving Temu's notice, unless otherwise required by applicable laws or regulations.
+Service Providers shall ensure the physical and environmental security of data centers, server room facilities, and other areas where Personal Data is stored, including by:
 
 - 
 
-Deletion shall follow industry best practices, including but not limited to both logical and physical deletion methods.
+Protecting information assets from unauthorized physical access;
 
 - 
 
-Service Providers shall comply with Temu’s requirements to certify that all information has been securely destroyed.
-
-#### 
-
-** 7）Security Monitoring**
+Managing, monitoring, and recording all personnel entering and exiting secure facilities; and 
 
 - 
 
-Service Provides shall implement technical measures to monitor and record network operations and cybersecurity incidents, with related logs retained in accordance with requirements.
+Preventing environmental hazards, such as extreme temperatures, fire, and water damage.
+
+**2.11  Business Continuity and Disaster Recovery**
+
+Service Providers shall implement business resilience, business /continuity and disaster recovery procedures designed to maintain services and/or enable recovery from foreseeable emergencies or disasters.
+
+**2.12  Security Incident**
+
+a) Service Providers shall establish comprehensive procedures for reporting and handling Security Incidents, clearly defining roles, responsibilities, and specific steps for incident detection, containment, investigation, reporting, remediation, and recovery. 
+
+b) Service Providers shall notify Temu within twenty-four (24) hours of detecting any Security Incident.
+
+c) Service Providers shall identify and designate an Incident Management Point of Contact (IMPOC) who can be reached in the event of a Security Incident.
+
+**3. Additional Requirements for Personal Data**
+
+If the Service Provided involves the transfer of Personal Data from Temu, the following additional requirements shall apply:
+
+**3.1 Internal Policy**
+
+Service Providers shall establish, maintain, and regularly update an internal Personal Data protection policy, and shall provide a copy of such policy to Temu upon Temu's request.
+
+**3.2 Data Encryption**
+
+a) Service Providers shall use industry-standard encryption technologies for transferring and storing Personal Data, especially when such data is transmitted over public networks (e.g., the Internet), via wireless network, or stored on portable or removable media (e.g., laptops, CDs/DVDs, USB drives, and backup tapes).
+
+b) Service Providers shall encrypt all Personal Data (including but not limited to name, address, e-mail address, phone number, identification number, etc.) using cryptographic methods that comply with applicable laws and regulations, and/or best practices. The use of DES, 3DES, MD5, SHA-1, or RSA with a key size of less than 2048-bit is prohibited.
+
+**3.3 Data Retention**
+
+a) Without prejudice to the general deletion and destruction requirements set forth in Section 2.6, Service Providers shall delete, destroy, return or de-identify Personal Data provided or made available by Temu within 30 days upon completion or termination of the service, unless otherwise required by applicable laws or regulations. 
+
+b) Where retention is required by applicable laws or regulations, Service Providers shall retain such Personal Data solely for the purpose of complying with such legal requirements. 
+
+**3.4 Data Subject Rights**
+
+Service Providers shall assist Temu in fulfilling Data Subject's request to exercise their privacy rights in relation to Personal Data.
+
+**3.5 Cross-border Data Transfer**
+
+The transfer of Personal Data across jurisdictions must comply with applicable legal and regulatory requirements of both the originating and receiving jurisdictions. Service Provider shall provide Temu with relevant compliance documentations.
+
+**3.6 Logging Requirements**
+
+a) Service Providers shall collect, manage, and retain audit, event, and security logs, including log data of any person who impersonates or attempts to impersonate Temu Personnel or Supplier Personnel with authorized access to Temu Information or Covered Information Systems. Such logs shall contain sufficient information to identify the following for each logged event: (i) the person or account that initiated the event; (ii) the time at which the event occurred; and (iii) the systems, data, or other resources affected.
+
+b) Service Providers shall ensure that logs do not contain personally identifiable information unless necessary to meet legal requirements (including tax or regulatory requirements).
+
+c) Service Providers shall retain logs for at least twelve (12) months for reference in the event of a Security Incident, unless otherwise required by applicable law.
+
+**3.7 Monitoring and Alerting**
+
+a) Service Providers shall establish mechanisms to monitor logs and system activities to trigger investigative alerts for suspicious actions, including multiple unauthorized calls.
+
+b) Service Providers shall implement monitoring alerts and processes to detect if information is extracted from the protected boundary or is available outside the protected boundary (e.g., published on the dark web).
+
+c) Service Providers shall conduct investigations when monitoring alerts are triggered and document all findings in accordance with their incident response procedures.
+
+**3.8 Vulnerability Management**
+
+a) Service Providers shall create and maintain a documented vulnerability management plan and/or operational manual to detect and remediate vulnerabilities. 
+
+b) Service Providers shall ensure that vulnerabilities are detected and remediated across all information systems, applications, and infrastructure components that store, process, or transmit Personal data. To this end, Service Providers shall comply with the following requirements:
 
 - 
 
-Unless explicitly required by laws and regulations, logs should not contain any Personal Data.
+Vulnerability scans shall be conducted at least once every 30 days;
 
 - 
 
-Service Providers shall establish change management procedures and tracking mechanisms designed to test, approve and monitor all material changes to the Service Provider’s technology and information assets.
+Change-triggered vulnerability scans shall be required following significant network, application or infrastructure changes;
 
 - 
 
-Service Providers shall conduct thorough review and approvals, and continuously monitor technology and information assets to ensure security and compliance.
-
-#### 
-
-** 8）Cyber Security**
+Code scans for vulnerabilities shall be completed prior to each software release; and
 
 - 
 
-Service Providers shall implement and maintain network security controls that provide for the use of enterprise firewalls and layered DMZ architectures, and intrusion detection systems and other traffic and event correlation procedures designed to protect systems from intrusion and limit the scope of any successful attack.
+Vulnerabilities identified through vulnerability scanning, penetration testing, and code scanning activities shall be remediated in accordance with the following timelines: a) critical vulnerabilities: within 7 days of discovery, and b) high-risk vulnerabilities: within 30 days of discovery.
+
+**3.9 Penetration Testing**
+
+a) Service Providers shall perform penetration testing at least annually using an industry-recognized methodology. 
+
+b) Penetration testing shall cover systems that process, store, or transmit Personal data, including:
 
 - 
 
-Service Providers shall implement and maintain vulnerability assessment, patch management and threat protection technologies, and scheduled monitoring procedures designed to identify, assess, mitigate and protect against identified security threats, viruses and other malicious code.
-
-#### 
-
-** 9）Physical and Environmental Security**
-
-Service Providers shall ensure the physical and environmental security of data centers, server room facilities, and other areas where Personal Data is stored:
-
-  - 
-
-Protect information assets from unauthorized physical access.
-
-  - 
-
-Manage, monitor, and record all personnel entering and exiting secure facilities.
-
-  - 
-
-Prevent environmental hazards, such as high temperatures, fire, and water damage.
-
-#### 
-
-** 10）Business Continuity and Disaster Recovery**
-
-Service Providers shall implement business resiliency/continuity and disaster recovery procedures designed to maintain service and/or recovery from foreseeable emergencies or disasters.
-
-#### 
-
-** 11）Security Incident**
+Network infrastructure, including public-facing and internal network boundaries, firewalls, routers, and switches;
 
 - 
 
-Service Providers shall establish comprehensive procedures for reporting and handling data Security Incidents, clearly defining roles, responsibilities, and specific steps for on-site incident handling, incident reporting, and post-incident recovery.
+Cloud environments, including cloud platforms and associated services and configurations;
 
 - 
 
-Service Providers shall notify Temu within 24 hours of detecting any Security Incident.
-
-### 
-
-**3.Additional Requirements for Personal Data**
-
-If the service provided involves the transfer of Personal Data from Temu, the following additional requirements must be met:
-
-#### 
-
-** 1）Service Providers shall publish and regularly update an internal Personal Data protection policy.**
-
-#### 
-
-** 2）Data Encryption**
+Application-layer assets, including web applications, APIs, databases, and file/object storage systems;
 
 - 
 
-Service Providers shall use industry-standard encryption technologies for transferring and storing Personal Data, especially when transmitted over public networks (e.g., the Internet), by wireless methods, or stored on portable or removable media (e.g., laptops, CDs/DVDs, USB drives, backup tapes).
+Social engineering testing (e.g., phishing simulations); and 
 
 - 
 
-Service Providers shall encrypt all Personal Data (including but not limited to name, address, e-mail address, phone number, ID, etc.) using cryptographic methods that complies with applicable laws, regulations, or best practices. The use of DES, DES3, MD5, SHA-1, or RSA with a key size smaller than 2048 is prohibited.
+Other in-scope systems, as applicable (e.g., desktop or mobile applications).
 
-#### 
+**3.10  Subcontractors**
 
-** 3）Data Retention**
+Service Providers shall conduct regular third-party risk assessments on an annual basis for all vendors or subcontractors before granting them access to Personal data.
 
-- 
+**4. Audit**
 
-Service Providers shall delete Personal Data within 30 days upon completion of the service.
+4.1 Temu may conduct audits either directly or through an independent certified public accounting firm or qualified auditor, at the Service Provider’s facilities and/or those of its subcontractors.
 
-- 
+4.2 Service Providers shall maintain all records relevant to an audit throughout the term of the agreement executed between the Service Provider and Temu (the "**Agreement**") and for twelve (12) months thereafter.
 
-Service Providers may retain Personal Data for over 30 days upon completion of the service only if required by applicable law, and solely for the purpose of complying with that law.
+4.3 If an audit identifies any violation of this Policy or applicable laws and regulations, the Service Provider shall, at its own cost and expense, remediate the identified risks within the timeframe agreed upon by the parties.
 
-- 
+**5. Others**
 
-Data Subject Rights
+5.1 This Policy forms an integral part of the Agreement executed between the Service Provider and Temu. By entering into the Agreement, the Service Provider acknowledges and agrees to be bound by and comply with the requirements and obligations set forth in this Policy. This Policy shall become effective and binding upon the parties as of the effective date of the Agreement.
 
-- 
+5.2 In the event of any conflict or inconsistency between the terms of this Policy and those of the Agreement executed between Temu and Service Providers, the terms of this Policy shall prevail to the extent of such conflict or inconsistency, unless otherwise expressly agreed in writing.
 
-Service Providers must assist Temu in fulfilling Data Subject rights.
-
-#### 
-
-** 4）Cross-border Data Transfer**
-
-The transfer of Personal Data across jurisdictions must comply with the legal and regulatory requirements of both the originating and receiving jurisdictions, and  relevant compliance documentations must be provided to Temu.
-
-### 
-
-**4.Audit**
-
-** 1）**Temu may conduct an audit either directly or through an independent certified public accounting firm, which may take place at the Service Provider’s facilities and/or those of its subcontractor.
-
-** 2）**Service Providers shall maintain all relevant records necessary for the audit throughout the duration of this agreement and for 12 months thereafter.
-
-** 3）**If the audit reveals any violation of this Policy or applicable laws and regulations, the Service Provider shall, at its own cost and expense, remediate those risks within an agreed-upon time frame.
-
-### 
-
-**5.Others**
-
-This policy is provided in both English and Chinese. In the event of any discrepancies, the English version shall prevail.
+5.3 Service Providers shall comply with the requirements set out in this Policy. In the event of any non-compliance, Temu reserves the right to require the relevant Service Provider to implement corrective measures within a specified timeframe, and, where necessary, restrict, suspend or terminate the Service Provider's access to Personal Data, without prejudice to any other rights or remedies available to Temu under the Agreement or applicable laws.

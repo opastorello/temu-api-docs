@@ -14,13 +14,13 @@ This policy applies to all Service Providers that access, receive or otherwise p
 
 Capitalized terms used throughout this Policy shall have the meanings assigned to them below:
 
-**1.1 Service Provider**: Any external service provider that access, receive or otherwise process data provided **or** made available by Temu, including but not limited to logistics providers, ERP service providers, merchandise partners with self-developed applications.
+**1.1 Service Provider**: Any external service provider that access, receive or otherwise process data provided or made available by Temu, including but not limited to logistics providers, ERP service providers, merchandise partners with self-developed applications.
 
 **1.2 Data Subject**: Any individual to whom Personal Data relates, whether directly or indirectly.
 
 **1.3 Personal Data**: Any information that identifies, relates to, describes, is reasonably capable of being associated with, or is linked or reasonably linkable, directly or indirectly, to an identified or identifiable natural person or household. “Personal Data” shall include analogous terms under applicable data protection laws.
 
-**1.4 Security Incident**: Any actual or suspended security breach, incident or security vulnerability that results in, or is reasonably likely to result in, the accidental or unlawful **destruction**, loss, alteration, unauthorized disclosure of, or access to Personal Data that is transmitted, stored or otherwise processed by, or is in the possession or control of, the Service Provider.
+**1.4 Security Incident**: Any actual or suspected security breach, incident or security vulnerability that results in, or is reasonably likely to result in, the accidental or unlawful destruction, loss, alteration, unauthorized disclosure of, or access to Personal Data that is transmitted, stored or otherwise processed by, or is in the possession or control of, the Service Provider.
 
 **2. General Security Measures**
 
@@ -112,7 +112,7 @@ Preventing environmental hazards, such as extreme temperatures, fire, and water 
 
 **2.11  Business Continuity and Disaster Recovery**
 
-Service Providers shall implement business resilience, business /continuity and disaster recovery procedures designed to maintain services and/or enable recovery from foreseeable emergencies or disasters.
+Service Providers shall implement business resilience, business continuity and disaster recovery procedures designed to maintain services and/or enable recovery from foreseeable emergencies or disasters.
 
 **2.12  Security Incident**
 

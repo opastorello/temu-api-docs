@@ -1200,6 +1200,36 @@
 
 ****
 
+****
+
+****
+
+****
+
+****
+
+****
+
+****
+
+****
+
+****
+
+****
+
+****
+
+****
+
+****
+
+****
+
+****
+
+****
+
 | Region | Site Region | supportLanguageList | SiteID | Weight | Weight-type | Weight[min,max] | Volume | Volume-type | Volume[min,max] | Currency-base price | Currency-retail price | Currency-type | Currency[min,max]-recommended retail price | Currency[min,max]-base price |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | United States -US | US | "en", "es", "fr", "pt-BR", "ru", "zh-Hans", "zh-Hant", "ar", "ko" | 100 | lb | 1 decimal point | [0.1,9999.9] | in | 1 decimal point | [0.1,999.9] | USD | USD | 2 decimal points | [0.01,99999999.99] | [0.02,99999999.99] |
@@ -1241,3 +1271,4 @@
 | Cyprus-CY | EU | "en", "el", "ru", "tr" | 117 | g | 1 decimal point | [0.1,9999999.9] | cm | 1 decimal point | [0.1,9999.9] | EUR | EUR | 2 decimal points | [0.01,99999999.99] | [0.02,99999999.99] |
 | Norway-NO | EU | "nb", "en" | 124 | g | 1 decimal point | [0.1,9999999.9] | cm | 1 decimal point | [0.1,9999.9] | NOK | NOK | Integer | [1,99999999] | [2,99999999] |
 | Luxembourg-LU | EU | "en", "de", "fr", "pt" | 152 | g | 1 decimal point | [0.1,9999999.9] | cm | 1 decimal point | [0.1,9999.9] | EUR | EUR | 2 decimal points | [0.01,99999999.99] | [0.02,99999999.99] |
+| Argentina - AR | GLO | "es", "en" | 189 | g | 1 decimal point | [0.1,9999999.9] | cm | 1 decimal point | [0.1,9999.9] | ARS | ARS | 2 decimal points | [0.01,99999999.99] | [0.02,99999999.99] |

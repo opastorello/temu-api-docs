@@ -308,6 +308,11 @@ curl -X POST \
     "listPriceType" : 1,
     "images" : [ "test", "test" ],
     "quantity" : 1,
+    "specDetails" : [ {
+      "parentSpecId" : 1,
+      "specId" : 1,
+      "specName" : "test"
+    } ],
     "externalProductType" : 1,
     "multiplePackage" : {
       "originNetContentNumber" : "test",
